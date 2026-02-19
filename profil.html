@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Desa Papringan</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        /* HEADER */
+        .top-header {
+            background-color: #258d2e;
+            color: white;
+            padding: 10px 40px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-area img {
+            width: 55px;
+        }
+
+        img {
+            position : absolute;
+            z-index: -1;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: #294b1e;
+            padding: 10px 40px;
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            cursor: pointer;
+        }
+
+        /* MAPS */
+        .maps {
+            padding: 60px 40px;
+            background-color: #f7f7f7;
+        }
+
+        .maps h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            color: #000000;
+            font-size: 28px;
+        }
+
+        .maps-desc {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            color: #444;
+        }
+
+        .maps-container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .maps-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        /* HOME */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(
+                rgba(61, 177, 86, 0.555),
+                rgba(59, 153, 71, 0.637)
+            ),
+            url('img/bg-desa.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            padding-left: 60px;
+            color: rgb(0, 0, 0);
+        }
+
+        .hero-content h2 {
+            font-size: 42px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin: 10px 0;
+        }
+
+        /* SECTION UMUM */
+        section {
+            padding: 60px;
+            display: none;
+        }
+
+        /* CARD */
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        /* INFOGRAFIS */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .info-box {
+            background: #e9ffe1;
+            padding: 25px;
+            text-align: center;
+            border-radius: 15px;
+        }
+
+        .info-box h3 {
+            color: #3a8f00;
+            font-size: 32px;
+        }
+
+        /* UMKM */
+        .umkm-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .umkm-card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .umkm-card h3 {
+            color: #000000;
+        }
+    </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="top-header">
+    <div class="logo-area">
+        <img src="img/LogoKabSemarang.png">
+        <div>
+            <h1>Desa Papringan</h1>
+            <p>Kabupaten Semarang</p>
+        </div>
+    </div>
+</header>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <ul>
+        <li><a onclick="showSection('home')">Home</a></li>
+        <li><a onclick="showSection('profil')">Profil Desa</a></li>
+        <li><a onclick="showSection('infografis')">Infografis</a></li>
+        <li><a onclick="showSection('umkm')">Daftar UMKM</a></li>
+        <li><a onclick="showSection('wisata')">Potensi Wisata Desa</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="hero" style="display:flex;">
+    <div class="hero-content">
+        <h2>Selamat Datang di</h2>
+        <h1>Website Desa Papringan</h1>
+        <p>Hadir sebagai pusat informasi dan pelayanan publik yang terbuka serta mudah diakses oleh masyarakat.</p>
+    </div>
+</section>
+
+<!-- MAPS SECTION -->
+<section id="home" class="maps" style="display:flex;">
+    <h2>Lokasi Kantor Desa Papringan</h2>
+    <div class="maps-desc">
+        <p>Kantor Kepala Desa Papringan menjadi pusat kegiatan pemerintahan sekaligus tempat masyarakat mengurus berbagai keperluan administrasi sehari-hari. Letaknya cukup strategis dan mudah dijangkau, sehingga warga bisa datang dengan nyaman kapan pun membutuhkan pelayanan. Suasana di sekitar kantor terasa asri dengan pepohonan yang rindang, membuat lingkungan terasa sejuk dan tidak terlalu ramai.
+        Bangunannya sederhana namun rapi dan terawat. Di sinilah warga biasanya mengurus surat-menyurat, data kependudukan, maupun keperluan administrasi lainnya. Selain itu, kantor desa juga menjadi tempat berdiskusi dan berkoordinasi terkait berbagai program pembangunan, kegiatan sosial, hingga pengembangan potensi desa seperti UMKM dan wisata lokal. Banyak keputusan penting desa lahir dari musyawarah yang dilakukan di tempat ini.
+        Di area kantor desa juga terdapat gedung serbaguna yang sering dimanfaatkan untuk berbagai kegiatan bersama. Mulai dari rapat warga, sosialisasi, pelatihan, kegiatan PKK, karang taruna, hingga acara kebersamaan masyarakat sering dilaksanakan di sini. Gedung ini menjadi ruang berkumpul yang hangat dan akrab, tempat warga saling bertemu, berdiskusi, dan mempererat silaturahmi.</p>
+    </div>
+
+    <div class="maps-container">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d783.4996462309822!2d110.64698341104626!3d-7.483495052960353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a6dba1fdb93e1%3A0xe9624b8cd509ee75!2sKantor%20Kepala%20Desa%20Papringan!5e1!3m2!1sid!2sid!4v1769397938424!5m2!1sid!2sid"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+<!-- PROFIL -->
+<section id="profil">
+    <div class="card">
+        <h2>Visi Desa</h2>
+        <p>Menciptakan Tata Kelola Pemerintahan Yang Amanah, Jujur, dan Bertanggungjawab Dalam Rangka Mewujudkan Desa Papringan Yang Transparan, Adil, Maju, Mandiri, Aman, dan Sejahtera</p>
+    </div>
+
+    <div class="card">
+        <h2>Misi Desa</h2>
+        <ol>
+            <li>Meningkatkan kualitas SDM yang beriman dan bertaqwa kepada Tuhan Yang Maha Esa, berbudaya serta menguasai ilmu pengetahuan dan teknologi.</li>
+            <li>Mengembangkan produk unggulan berbasis potensi lokal yang sinergi dan berdaya saing serta berwawasan lingkungan untuk menciptakan lapangan pekerjaan dan meningkatkan pendapatan masyarakat.</li>
+            <li>Menciptakan pemerintahan yang katalistik dan dinamis dengan mengedepankan prinsip good goverment didukung kelembagaan yang efektif dan kinerja aparatur yang kompeten, serta pemanfaatan teknologi informatika;</li>
+            <li>Menyediakan infrastruktur daerah yang merata guna mendukung peningkatan kualitas pelayanan dasar dan percepatan pembangunan;</li>
+            <li>Mendorong terciptanya partisipasi dan kemandirian masyarakat, kesetaraan dan keadilan gender serta perlindungan anak di semua bidang pembangunan;</li>
+            <li>Mendorong terciptanya sumber daya alam dan lingkungan hidup dengan tetap menjaga kelestariannya.</li>
+        </ol>
+    </div>
+</section>
+
+<!-- INFOGRAFIS -->
+<section id="infografis">
+    <h2>Infografis Desa</h2><br>
+
+    <div class="info-grid">
+        <div class="info-box">
+            <h3>2.872</h3>
+            <p>Jumlah Penduduk</p>
+        </div>
+        <div class="info-box">
+            <h3>189</h3>
+            <p>Kepala Keluarga</p>
+        </div>
+        <div class="info-box">
+            <h3>13</h3>
+            <p>Dusun</p>
+        </div>
+        <div class="info-box">
+            <h3>18</h3>
+            <p>UMKM Aktif</p>
+        </div>
+    </div>
+</section>
+
+<!-- UMKM -->
+<section id="umkm">
+    <h2>Daftar UMKM Desa</h2><br>
+
+    <div class="umkm-grid">
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Madu Lanceng</h3>
+            <p>UMKM Madu Lanceng ini merupakan usaha lokal desa Papringan yang memproduksi dan menjual madu alamu dari lebah lanceng (Trigona Laeviceps) yang diolah tanpa campuran bahan kimia sehingga keaslian dan kualitasnya tetap terjaga. Proses budidaya dan panen ini dilakukan dengan cara tradisional dan menghasilkan madu dengan rasa khas asam-manis yang memiliki berbagai manfaat untuk kesehatan.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>WM. Soto Bu Sawi</h3>
+            <p>Warung Soto Bu Sawi sudah lama dikenal warga Desa Papringan sebagai tempat makan soto dengan rasa rumahan yang khas. Kuahnya gurih, isian sotonya pas, dan selalu disajikan hangat. Warung ini sering menjadi pilihan sarapan maupun makan siang karena rasanya yang konsisten dan suasananya yang sederhana, bikin pengunjung merasa seperti makan di rumah sendiri.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Soto Gambul</h3>
+            <p>Soto Gambul menjadi salah satu kuliner favorit di Desa Papringan dengan cita rasa soto yang kuat dan menggugah selera. Racikan bumbu yang khas membuat soto ini punya ciri tersendiri dibanding soto lainnya. Kehadirannya tidak hanya melayani warga sekitar, tetapi juga menarik pembeli dari luar desa yang penasaran dengan kelezatan soto khas Papringan.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Bepri Dwi Otomo – Usaha Hidroponik Tani</h3>
+            <p>Usaha Hidroponik Tani Bepri Dwi Otomo menghadirkan hasil pertanian segar dari sistem tanam hidroponik yang ramah lingkungan. Sayuran yang dihasilkan lebih bersih, segar, dan sehat untuk dikonsumsi. UMKM ini menunjukkan bahwa Desa Papringan memiliki potensi pertanian modern yang bisa berkembang seiring dengan kebutuhan masyarakat akan pangan sehat.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Apem Ndeso Mugi Berkah</h3>
+            <p>Apem Ndeso Mugi Berkah menghadirkan jajanan tradisional dengan cita rasa khas desa yang masih terjaga hingga kini. Dibuat dengan resep sederhana dan penuh ketelatenan, apem ini sering hadir dalam berbagai acara warga maupun sebagai camilan sehari-hari. Usaha ini menjadi salah satu bentuk pelestarian kuliner tradisional khas Desa Papringan.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Seblak Prasmanan Mbak Andhit</h3>
+            <p>Seblak Prasmanan Mbak Andhit menawarkan sensasi seblak dengan konsep prasmanan yang jarang ditemui di desa. Pembeli bisa memilih sendiri isian sesuai selera, mulai dari kerupuk, sayuran, hingga topping lainnya. Rasanya yang pedas gurih dan porsinya yang fleksibel membuat seblak ini digemari berbagai kalangan, terutama anak muda.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Soto Tugu Tani</h3>
+            <p>Soto Tugu Tani menjadi salah satu pilihan kuliner yang mengenyangkan dengan rasa soto yang sederhana namun nikmat. Disajikan dengan porsi pas dan harga terjangkau, soto ini cocok untuk dinikmati kapan saja. Keberadaannya menambah ragam kuliner khas Desa Papringan yang tumbuh dari usaha masyarakat setempat.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Sate Ayam Madura Cak Nul</h3>
+            <p>Sate Ayam Madura Cak Nul dikenal dengan bumbu kacangnya yang kental dan aroma bakaran yang menggugah selera. Potongan ayamnya empuk dan dibakar dengan pas, membuat sate ini selalu ramai pembeli. UMKM ini menjadi salah satu kuliner malam yang memperkaya suasana dan cita rasa khas di Desa Papringan.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Warung Mbak Nis</h3>
+            <p>Warung Mbak Nis dikenal sebagai tempat jajan yang cukup ramai di Desa Papringan. Warung ini terkenal dengan berbagai pilihan minuman segar seperti es teh, pop ice, dan minuman lainnya yang cocok dinikmati saat cuaca panas. Selain minuman, tersedia juga beberapa makanan ringan yang pas untuk teman ngobrol atau sekadar bersantai. Sederhana namun selalu ramai pembeli, Warung Mbak Nis menjadi salah satu usaha kecil yang ikut menghidupkan suasana di desa.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm1.jpg">
+            <h3>Fried Chicken Bolodewe</h3>
+            <p>Fried Chicken Bolodewe menyajikan menu chicken teriyaki siap saji dengan rasa gurih dan lezat. Cocok untuk pilihan makan cepat, terutama di sore hari saat ingin makanan yang praktis dan mengenyangkan. Kehadirannya menjadi alternatif kuliner yang digemari anak muda maupun keluarga karena penyajiannya cepat dan rasanya pas di lidah.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm2.jpg">
+            <h3>Tenongan Podho Moro</h3>
+            <p>Pasar Tenongan Podho Moro menjadi sentra jajanan tradisional dan UMKM rumahan Desa Papringan. Menjual pastel, risoles, kue basah, gorengan, serta menjadi tempat pengumpulan produk warga. Olahan rumahan bercita rasa autentik ini berkonsep sederhana dan hangat, berfungsi sebagai pemberdayaan ekonomi, wisata kuliner, pusat oleh-oleh, serta media promosi kreatif warga desa setempat yang berpotensi berkembang.</p>
+        </div>
+
+        <div class="card umkm-card">
+            <img src="img/umkm3.jpg">
+            <h3>Warung Bulbi</h3>
+            <p>Warung Bulbi menawarkan minuman segar seperti aneka jus buah, es teh, dan minuman dingin lainnya yang cocok dinikmati di tengah cuaca panas. Dengan konsep warung kaki lima yang bersih dan praktis, warung ini menjadi tempat favorit warga untuk beristirahat sejenak sambil menikmati minuman sehat dan menyegarkan. Pelayanan yang ramah serta variasi menu menjadikan Warung Bulbi memiliki potensi sebagai titik persinggahan wisatawan maupun pengguna jalan.
+        </div> 
+
+         <div class="card umkm-card">
+            <img src="img/umkm2.jpg">
+            <h3>Angkringan Lek Kris</h3>
+            <p>Angkringan Lek Kris menjadi kuliner favorit warga Desa Papringan untuk bersantai dan berkumpul. Menyajikan nasi bandeng, nasi sambel teri, gorengan, serta minuman hangat dan dingin bercita rasa sederhana. Suasana santai dan harga terjangkau menjadikannya tempat singgah selepas aktivitas, berpotensi dikembangkan sebagai wisata kuliner malam bernuansa pedesaan dan kebersamaan masyarakat setempat yang ramah hangat.</p>
+        </div>
+    </div>
+</section>
+
+<!-- WISATA -->
+<section id="wisata">
+    <h2>Potensi Wisata Desa</h2><br>
+    <div class="grid">
+        <div class="card">
+            <img src="img/WisataPapringan.jpg">
+            <h3>Wisata Mbalong</h3>
+            <p>Wisata Mbalong Kaporan menyuguhkan panorama persawahan yang luas dengan latar belakang perbukitan dan pegunungan yang memanjakan mata. Area ini cocok dijadikan tempat bersantai, menikmati suasana alam, serta spot fotografi alam terbuka. Keindahan hamparan sawah yang hijau, terutama saat musim tanam dan panen, menjadi daya tarik utama wisata ini. Selain sebagai tempat rekreasi, Mbalong Kaporan juga berpotensi dikembangkan sebagai wisata edukasi pertanian dan wisata keluarga berbasis alam.</p>
+        </div>
+        <div class="card">
+            <img src="img/wisata2.jpg">
+            <h3>Papringan Waterfall</h3>
+            <p>Papringan Waterfall merupakan destinasi wisata alam yang unik dengan aliran air yang melewati terasering alami. Air terjun ini menyatu dengan lingkungan persawahan dan vegetasi hijau di sekitarnya, menciptakan suasana yang sejuk dan menenangkan. Tempat ini sangat cocok bagi pengunjung yang ingin menikmati keindahan alam sambil merasakan ketenangan khas pedesaan. Papringan Waterfall juga berpotensi menjadi lokasi wisata ekowisata dan wisata fotografi alam.</p>
+        </div>
+        <div class="card">
+            <img src="img/wisata3.jpg">
+            <h3>Air Terjun Kadirojo</h3>
+            <p>Air Terjun Kadirojo menjadi salah satu destinasi wisata favorit di Desa Papringan. Dengan aliran air yang jernih dan bebatuan alami di sekitarnya, tempat ini menawarkan pengalaman wisata alam yang menyegarkan. Lingkungan yang masih alami serta akses menuju lokasi yang menantang menjadikan Air Terjun Kadirojo cocok bagi pecinta wisata alam dan kegiatan ringan seperti trekking. Keindahan air terjun ini memiliki potensi besar untuk dikembangkan sebagai destinasi wisata berbasis konservasi dan petualangan ringan.</p>
+        </div>
+    </div>
+</section>
+
+<script>
+    function showSection(id) {
+        const sections = document.querySelectorAll("section");
+        sections.forEach(section => {
+            section.style.display = "none";
+        });
+
+        document.getElementById(id).style.display =
+            id === "home" ? "flex" : "block";
+    }
+</script>
+
+</body>
+</html>
